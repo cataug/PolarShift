@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments
+.polars_env/
+.smoke_env/
+.preview_venv/
+.venv/
+env/
+venv/
+
+# Raw datasets / archives
+raw/
+datasets/
+dataset/
+data/raw/
+data/extracted/
+global_sentinel2_snow/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+*.tif
+*.tiff
+
+# Heavy model artifacts
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+checkpoints/
+models/
+hf_cache/
+
+# Experiment trackers / cache
+wandb/
+mlruns/
+.cache/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

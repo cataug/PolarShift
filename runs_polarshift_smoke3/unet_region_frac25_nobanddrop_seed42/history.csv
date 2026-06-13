@@ -1,0 +1,2 @@
+epoch,train_loss,train_miou,train_dice_snow,val_loss,val_miou,val_dice_snow,lr
+1,1.6232858101526897,0.36841837565096675,0.0,1.662948211034139,0.4999999999998983,0.0,0.0

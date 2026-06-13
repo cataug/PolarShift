@@ -1,0 +1,18 @@
+{
+  "manifest": "/home/tahiti/PolarShift/code/polarshift_lite/data/manifest.csv",
+  "outdir": "/home/tahiti/PolarShift/runs_polarshift_smoke3/unet_region_frac100_nobanddrop_seed42",
+  "model": "unet",
+  "split": "region",
+  "img_size": 128,
+  "epochs": 1,
+  "patience": 1,
+  "batch_size": 1,
+  "num_workers": 0,
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "seed": 42,
+  "label_fraction": 1.0,
+  "banddrop": false,
+  "max_train_samples": 3,
+  "max_val_samples": 3
+}
